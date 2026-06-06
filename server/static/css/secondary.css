@@ -1,0 +1,215 @@
+:root {
+
+  /* =========================
+     PRIMARY BRAND COLORS
+  ========================== */
+
+  --primary_color: #0A1224;              /* Deep Navy */
+  --secondary_primary_color: #121B2F;   /* Dark Navy */
+  --primary_blue: #0A66FF;              /* Main Accent Blue */
+  --light_blue: #338BFF;                /* Hover / Highlight Blue */
+
+  /* =========================
+     BACKGROUNDS
+  ========================== */
+
+  --background_color: #F5F7FA;          /* Main Light Background */
+  --section_background: #FFFFFF;        /* White Sections */
+  --dark_section: #0F141E;              /* Dark Cards / Footer */
+
+  /* =========================
+     TEXT COLORS
+  ========================== */
+
+  --heading_color: #0F172A;             /* Main Headings */
+  --text_color: #334155;                /* Paragraph Text */
+  --muted_text: #6B7280;                /* Secondary Text */
+  --white_text: #FFFFFF;                /* White Text */
+
+  /* =========================
+     UI COLORS
+  ========================== */
+
+  --border_color: #E5E7EB;              /* Borders */
+  --light_border: #F1F5F9;              /* Subtle Borders */
+
+  --success: #25D366;                   /* WhatsApp Green */
+  --warning: #FFC107;                   /* Warning Yellow */
+  --danger: #FF3B30;                    /* Error Red */
+
+  /* =========================
+     GRADIENTS
+  ========================== */
+
+  --primary_gradient: linear-gradient(
+    135deg,
+    #0A1224 0%,
+    #0A66FF 100%
+  );
+
+  --secondary_gradient: linear-gradient(
+    135deg,
+    #121B2F 0%,
+    #1E293B 100%
+  );
+
+  --accent_gradient: linear-gradient(
+    135deg,
+    #0A1224 0%,
+    #1A56FF 100%
+  );
+
+  /* =========================
+     SHADOWS
+  ========================== */
+
+  --shadow_sm: 0 2px 8px rgba(0,0,0,0.05);
+  --shadow_md: 0 8px 24px rgba(0,0,0,0.08);
+  --shadow_lg: 0 20px 40px rgba(0,0,0,0.12);
+
+  /* =========================
+     BORDER RADIUS
+  ========================== */
+
+  --radius_sm: 8px;
+  --radius_md: 14px;
+  --radius_lg: 22px;
+
+}
+
+
+/* =========================
+   TYPOGRAPHY
+========================== */
+
+/* HEADINGS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit", sans-serif;
+  color: var(--heading_color);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+
+/* HERO HEADING */
+
+.hero_heading {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+
+/* SECTION TITLES */
+
+.section_title {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+
+/* BODY TEXT */
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--background_color);
+  color: var(--text_color);
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+
+/* PARAGRAPHS */
+
+p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text_color);
+}
+
+
+/* NAVIGATION */
+
+nav,
+.nav_link {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+
+/* BUTTONS */
+
+button,
+.btn {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  border-radius: var(--radius_md);
+  transition: all 0.3s ease;
+}
+
+
+/* PRIMARY BUTTON */
+
+.btn_primary {
+  background: var(--primary_blue);
+  color: white;
+  border: none;
+}
+
+.btn_primary:hover {
+  background: var(--light_blue);
+}
+
+
+/* OUTLINE BUTTON */
+
+.btn_outline {
+  background: transparent;
+  border: 1px solid var(--border_color);
+  color: var(--heading_color);
+}
+
+
+/* CARD STYLING */
+
+.card {
+  background: white;
+  border: 1px solid var(--light_border);
+  border-radius: var(--radius_lg);
+  box-shadow: var(--shadow_sm);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow_md);
+}
+
+
+/* DARK SECTION */
+
+.dark_section {
+  background: var(--primary_gradient);
+  color: white;
+}
+
+
+/* ICON COLORS */
+
+.icon_primary {
+  color: var(--primary_blue);
+}
+
+.icon_success {
+  color: var(--success);
+}

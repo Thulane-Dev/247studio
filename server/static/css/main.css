@@ -1,0 +1,603 @@
+:root {
+  /* =========================
+     PRIMARY BRAND COLORS
+  ========================== */
+
+  --primary_color: #0a1224; /* Deep Navy */
+  --secondary_primary_color: #121b2f; /* Dark Navy */
+  --primary_blue: #0a66ff; /* Main Accent Blue */
+  --light_blue: #338bff; /* Hover / Highlight Blue */
+
+  /* =========================
+     BACKGROUNDS
+  ========================== */
+
+  --background_color: #f5f7fa; /* Main Light Background */
+  --section_background: #ffffff; /* White Sections */
+  --dark_section: #0f141e; /* Dark Cards / Footer */
+
+  /* =========================
+     TEXT COLORS
+  ========================== */
+
+  --heading_color: #0f172a; /* Main Headings */
+  --text_color: #334155; /* Paragraph Text */
+  --muted_text: #6b7280; /* Secondary Text */
+  --white_text: #ffffff; /* White Text */
+
+  /* =========================
+     UI COLORS
+  ========================== */
+
+  --border_color: #e5e7eb; /* Borders */
+  --light_border: #f1f5f9; /* Subtle Borders */
+
+  --success: #25d366; /* WhatsApp Green */
+  --warning: #ffc107; /* Warning Yellow */
+  --danger: #ff3b30; /* Error Red */
+
+  /* =========================
+     GRADIENTS
+  ========================== */
+
+  --primary_gradient: linear-gradient(135deg, #0a1224 0%, #0a66ff 100%);
+
+  --secondary_gradient: linear-gradient(135deg, #121b2f 0%, #1e293b 100%);
+
+  --accent_gradient: linear-gradient(135deg, #0a1224 0%, #1a56ff 100%);
+
+  /* =========================
+     SHADOWS
+  ========================== */
+
+  --shadow_sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow_md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow_lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+
+  /* =========================
+     BORDER RADIUS
+  ========================== */
+
+  --radius_sm: 8px;
+  --radius_md: 14px;
+  --radius_lg: 22px;
+}
+
+/* HERO HEADING */
+
+.hero_heading {
+  /* font-family: "Manrope", sans-serif; */
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: white;
+}
+
+.primary_blue {
+  color: var(--primary_blue) !important;
+}
+
+.hero_sub_title {
+  color: white;
+  font-weight: 700;
+}
+
+.hero_text {
+  color: white !important;
+  width: 60%;
+}
+
+/* BODY TEXT */
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--background_color);
+  color: var(--text_color);
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* PARAGRAPHS */
+
+p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text_color);
+}
+
+.primary_button {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  border-radius: var(--radius_sm);
+  transition: all 0.3s ease;
+  background: #0a66ff;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+}
+
+.primary_button:hover {
+  background: var(--light_blue);
+}
+
+/* OUTLINE BUTTON */
+
+.primary_outline {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  border-radius: var(--radius_sm);
+  transition: all 0.3s ease;
+  padding: 10px 30px;
+}
+
+.btn_outline {
+  background: transparent;
+  border: 1px solid var(--border_color);
+  color: var(--heading_color);
+}
+
+.section_titles {
+  font-family: "Outfit", sans-serif;
+  color: var(--heading_color);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.section_title_blue {
+  color: var(--primary_blue) !important;
+}
+
+.card {
+  background: #fcfcfc;
+  border: 1px solid var(--light_border);
+  border-radius: var(--radius_md);
+  box-shadow: var(--shadow_sm);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow_md);
+}
+
+.card_title {
+  color: var(--heading_color);
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.card_text {
+  color: #575d68;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.choose_component {
+  background-color: var(--primary_color);
+  padding-top: 40px;
+  padding-bottom: 40px;
+  margin-top: 100px;
+}
+
+.service_icons {
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+}
+
+/* why choose us  */
+.border-col {
+  border-right: 1px solid #dddddd7d;
+}
+
+/* remove border from last column */
+.border-col:last-child {
+  border-right: none;
+}
+
+.choose_title {
+  font-weight: 800;
+}
+
+.white_text {
+  color: rgba(255, 255, 255, 0.734);
+  line-height: 23px;
+}
+
+.choose_sub_titles {
+  color: white;
+  font-weight: 800;
+}
+
+/* Products  */
+.products_title {
+  color: var(--heading_color);
+  font-weight: 700;
+}
+
+.product_image_wrapper {
+  position: relative;
+}
+
+.products_image {
+  height: 280px;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: var(--radius_sm);
+  border-top-right-radius: var(--radius_sm);
+}
+
+.price_circle {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+
+  background: var(--primary_gradient);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  z-index: 2;
+
+  border: 3px solid white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  transform: rotate(-10deg);
+}
+
+.tech_pricing {
+  border: 3px solid white;
+  border-radius: 0px;
+  border-top-right-radius: var(--radius_sm);
+  background: var(--primary_gradient);
+  color: white;
+  text-align: center;
+  font-weight: 600;
+}
+
+.dark_green_gradient_luxury {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0)),
+    linear-gradient(145deg, #001f14, #004d33, #007a52);
+
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.25),
+    inset 0 1px 2px rgba(255, 255, 255, 0.15);
+}
+
+/* DARK PREMIUM GREEN */
+.dark_green_gradient {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0)),
+    linear-gradient(135deg, #003d29 0%, #006644 40%, #009966 100%);
+}
+
+.small_text {
+  font-size: 12px;
+  line-height: 1.1;
+}
+
+.price_text {
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+/* Services  */
+
+.tech_image {
+  height: 200px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.price_badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--primary_gradient);
+  color: white;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 20px;
+  z-index: 2;
+  border: 3px solid white;
+}
+
+.tech_service_background {
+  position: relative;
+}
+
+.past_projects_icon {
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  background-color: white;
+}
+
+/* how it works  */
+.work_icon_container {
+  height: 60px;
+  width: 60px;
+  font-size: 30px;
+  border-radius: var(--radius_sm);
+  color: var(--primary_blue);
+  /* background-color: #338bff6f; */
+  background-color: #338bff3a;
+  background-color: #338bff16;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.work_chevron {
+  font-size: 40px;
+}
+
+/* Elevate Banner  */
+
+/* =========================
+   CTA SECTION BACKGROUND
+========================= */
+
+/* .cta_section {
+  background: linear-gradient(
+    90deg,
+    #0a66ff 0%,
+    #0a5af0 20%,
+    #0848d8 45%,
+    #0639b8 70%,
+    #052e99 100%
+  );
+
+  position: relative;
+  overflow: hidden;
+} */
+
+.cta_section {
+  background: linear-gradient(
+    90deg,
+    #084ed1 0%,
+    #0747c2 20%,
+    #063cad 45%,
+    #052f91 70%,
+    #041f66 100%
+  );
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* OPTIONAL GLOW OVERLAY */
+.cta_section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 255, 255, 0.08),
+    transparent 40%
+  );
+
+  pointer-events: none;
+}
+
+/* OPTIONAL SUBTLE GRID PATTERN */
+.cta_section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.elevate_banner {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.banner_title {
+  color: white;
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+/* Footer  */
+.footer_container {
+  /* background: var(--secondary_gradient); */
+  background-color: black;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.footer_logo {
+  height: 120px;
+  object-fit: contain;
+}
+
+.socials_component {
+  height: 40px;
+  width: 40px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 17px;
+  border-radius: 50%;
+  border: 2px solid white;
+  color: white !important;
+}
+
+/* Promotion  */
+.promotion_banner {
+  height: 600px;
+  width: 100%;
+  object-fit: contain;
+  border-radius: var(--radius_sm);
+}
+
+.hero_padding {
+  padding-left: 60px;
+}
+
+.section_bottom_margin {
+  margin-bottom: 120px;
+}
+
+/* navbar style  */
+.navbar_links {
+  font-weight: 700;
+}
+
+.white-close {
+  filter: invert(1);
+}
+
+.home-link {
+  position: relative;
+  color: white;
+}
+
+/* underline */
+.home-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary_blue);
+}
+
+section {
+  scroll-margin-top: 120px;
+}
+
+/* Animation Overflow  */
+.overflow_content {
+  overflow: hidden !important;
+}
+
+/* whatsapp floating button  */
+.whatsapp_float_text {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+
+  /* background-color: #3ac24e; */
+  background-color: #25d366;
+  color: #fff;
+
+  padding: 12px 15px;
+
+  border-radius: 50px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  z-index: 9999;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+}
+
+/* icon size fix */
+.whatsapp_float_text i {
+  font-size: 22px;
+}
+
+/* hover */
+.whatsapp_float_text:hover {
+  transform: scale(1.05);
+  background-color: #20b858;
+}
+
+/* Small Screen  */
+@media screen and (max-width: 576px) {
+  .hero_padding {
+    padding-left: 0px;
+  }
+
+  .hero_text {
+    color: white !important;
+    width: 100%;
+  }
+
+  .sm_buttons {
+    width: 100%;
+  }
+
+  .section_bottom_margin {
+    margin-bottom: 70px;
+  }
+
+  .center_text {
+    text-align: center;
+  }
+
+  .center_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 821px) {
+  .hero_padding {
+    padding-left: 0px;
+  }
+
+  .hero_text {
+    color: white !important;
+    width: 90%;
+  }
+
+  .center_text {
+    text-align: center;
+  }
+
+  .center_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
